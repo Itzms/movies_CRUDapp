@@ -40,16 +40,30 @@ Database:
 
 ---
 
-📂 Project structure
+# 📂 Project structure
 
 movies_CRUDapp/
 │
-├── client/   // frontend(React UI)
-├── server/      //backend (API + DB logic)
+├── client/   // frontend (react UI)
+├── server/      // Backend (API + DB Logic)
 ├── README.md
 
 ---
+#  🔗 API Endpoints
 
+the backend follows REST API structure:
+
+- GET "/api/movies" → fetch all movies
+- GET "/api/movies/:id" → fetch single movie
+- POST "/api/movies" → add new movie
+- PUT "/api/movies/:id" → update movie
+- DELETE "/api/movies/:id" → delete movie
+
+extra:
+
+- filtering supported → "/api/movies?genre=action"
+
+---
 # the Setup
 
 Clone repository
